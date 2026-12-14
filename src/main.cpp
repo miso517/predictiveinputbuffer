@@ -423,7 +423,7 @@ public:
 
         // Full Show-Trajectory lookahead for Wave (65 ticks / 50 ticks Mini Wave)
         // so it sees spikes and sawblades 1-3 blocks ahead along the diagonal path!
-        int targetHorizon = isMiniWave ? 95 : (isWave ? 105 : 225);
+        int targetHorizon = isMiniWave ? 75 : (isWave ? 100 : 165);
         int maxDelayFrames = isWave ? m_maxTicksWave : m_maxTicksNormal;
 
         // 4. Check Frame 0 (immediate input) across the full trajectory horizon
