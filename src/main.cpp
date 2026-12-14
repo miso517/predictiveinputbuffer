@@ -166,7 +166,7 @@ public:
         if (value == "4 / 4") setPreset(1);
         else if (value == "8 / 8") setPreset(2);
         else if (value == "16 / 8") setPreset(3);
-        else if (value == "32 / 16") setpreset(4);
+        else if (value == "32 / 16") setPreset(4);
         else if (value == "Off") setPreset(5);
         else setPreset(0);
     }
@@ -209,7 +209,7 @@ public:
                 m_maxTicksWave = 8;
                 printf("[InputBuffer] F6 Cycle -> STAGE 4: 16 Ticks All | 8 Ticks Wave (4.0f / 2.0f @ 60fps)\n");
                 break;
-            case 4;
+            case 4:
                 m_enabled = true;
                 m_maxTicksNormal = 32;
                 m_maxTicksWave = 16;
