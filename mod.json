@@ -4,7 +4,7 @@
         "win": "2.2091",
         "android": "2.2091"
     },
-    "version": "v1.0.6",
+    "version": "v1.0.7",
     "id": "ai.predictivebuffer",
     "name": "Predictive Input Buffer",
     "description": "Trajectory-based 1-2 frame press and wave release input buffer.",
@@ -22,6 +22,7 @@
                 "4 / 4",
                 "8 / 8",
                 "16 / 8",
+                "32 / 16",
                 "Off"
             ]
         },
