@@ -45,8 +45,8 @@ void configureDebugOverlay(PlayLayer* layer, bool enabled) {
 // True Wave Spam Guard: only bypasses the buffer if you do at least
 // SPAM_STREAK_REQUIRED consecutive inputs faster than SPAM_INTERVAL_TICKS apart.
 // This keeps isolated micro-clicks and spike/sawblade dodges 100% protected!
-constexpr int SPAM_INTERVAL_TICKS = 8;
-constexpr int SPAM_STREAK_REQUIRED = 3;
+constexpr int SPAM_INTERVAL_TICKS = 4;
+constexpr int SPAM_STREAK_REQUIRED = 2;
 
 // ============================================================================
 
