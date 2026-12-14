@@ -422,7 +422,7 @@ public:
 
         // Full Show-Trajectory lookahead for Wave (65 ticks / 50 ticks Mini Wave)
         // so it sees spikes and sawblades 1-3 blocks ahead along the diagonal path!
-        int targetHorizon = isMiniWave ? 50 : (isWave ? 65 : 160);
+        int targetHorizon = isMiniWave ? 95 : (isWave ? 105 : 225);
         int maxDelayFrames = isWave ? m_maxTicksWave : m_maxTicksNormal;
 
         // 4. Check Frame 0 (immediate input) across the full trajectory horizon
@@ -497,7 +497,7 @@ public:
 #ifdef GEODE_IS_WINDOWS
         if (GetAsyncKeyState(VK_F6) & 1) {
             static constexpr const char* presets[] = {"2 / 2", "4 / 4", "8 / 8", "16 / 8", "32 / 16", Off"};
-            const int nextPreset = (m_presetIndex + 1) % 6;
+            const int nextPreset = (m_presetIndex + 1) % 5;
             setPreset(nextPreset);
             Mod::get()->setSettingValue<std::string>("buffer-stage", presets[nextPreset]);
         }
