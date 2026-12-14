@@ -496,8 +496,8 @@ public:
 
 #ifdef GEODE_IS_WINDOWS
         if (GetAsyncKeyState(VK_F6) & 1) {
-            static constexpr const char* presets[] = {"2 / 2", "4 / 4", "8 / 8", "16 / 8", "Off"};
-            const int nextPreset = (m_presetIndex + 1) % 5;
+            static constexpr const char* presets[] = {"2 / 2", "4 / 4", "8 / 8", "16 / 8", "32 / 16", Off"};
+            const int nextPreset = (m_presetIndex + 1) % 6;
             setPreset(nextPreset);
             Mod::get()->setSettingValue<std::string>("buffer-stage", presets[nextPreset]);
         }
